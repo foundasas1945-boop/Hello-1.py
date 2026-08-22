@@ -1,1 +1,2 @@
-# Hello-1.py
+name = imput("What is your name? ")
+print("Hello, " + name + "!")
